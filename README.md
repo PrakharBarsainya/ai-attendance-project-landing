@@ -4,9 +4,17 @@ A modern and responsive landing page for an **AI-powered attendance system** bui
 
 The landing page provides an interactive introduction to the AI attendance platform with a clean UI, custom styling, and responsive design.
 
+---
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://snapclass-prakhar.streamlit.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge)](https://github.com/shradha-khapra/ai-attendance-project-landing)
+## 🌐 Live Demo
+
+Explore the project through the links below:
+
+- 🎨 **Landing Page:** https://ai-attendance-project-landing-eight.vercel.app/
+- 🚀 **AI Attendance App:** https://snapclass-prakhar.streamlit.app/
+
+The landing page provides an overview of the project, its features, workflow, and technology stack, while the Streamlit application demonstrates the AI-powered attendance system in action.
+
 ---
 
 # 🚀 Project Overview
